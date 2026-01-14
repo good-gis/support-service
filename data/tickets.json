@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ticket-001",
+    "user_id": "user-001",
+    "subject": "Не работает авторизация",
+    "description": "При входе получаю ошибку 401. Пробовал сбросить пароль, не помогает. Токен должен быть действительным.",
+    "status": "open",
+    "priority": "high",
+    "created_at": "2024-03-10"
+  },
+  {
+    "id": "ticket-002",
+    "user_id": "user-002",
+    "subject": "Как перейти на Premium?",
+    "description": "Хочу получить доступ к расширенным функциям. Как оплатить подписку?",
+    "status": "open",
+    "priority": "low",
+    "created_at": "2024-03-11"
+  },
+  {
+    "id": "ticket-003",
+    "user_id": "user-003",
+    "subject": "API возвращает ошибку 429",
+    "description": "Наш сервис начал получать ошибки 429 при обращении к API. У нас Enterprise план, лимит должен быть 1000 запросов.",
+    "status": "in_progress",
+    "priority": "high",
+    "created_at": "2024-03-09",
+    "updated_at": "2024-03-10"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "user-001",
+    "name": "Иван Иванов",
+    "email": "ivan@example.com",
+    "plan": "premium",
+    "created_at": "2024-01-15"
+  },
+  {
+    "id": "user-002",
+    "name": "Мария Петрова",
+    "email": "maria@example.com",
+    "plan": "free",
+    "created_at": "2024-02-20"
+  },
+  {
+    "id": "user-003",
+    "name": "Алексей Сидоров",
+    "email": "alexey@company.com",
+    "plan": "enterprise",
+    "created_at": "2023-11-10"
+  }
+]
