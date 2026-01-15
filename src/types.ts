@@ -29,3 +29,17 @@ export interface SearchResult {
   document: Document;
   score: number;
 }
+
+export interface Task {
+  id: string;
+  ticket_id?: string;
+  title: string;
+  description: string;
+  status: "pending" | "in_progress" | "completed" | "blocked";
+  priority: "low" | "medium" | "high" | "urgent";
+  assigned_to?: string;
+  due_date?: string;
+  created_at: string;
+  updated_at?: string;
+  tags?: string[];
+}

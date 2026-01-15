@@ -1,0 +1,64 @@
+[
+  {
+    "id": "task-001",
+    "ticket_id": "ticket-001",
+    "title": "Исправить ошибку авторизации 401",
+    "description": "Проверить токены и срок действия сессий. Возможно, проблема с refresh token.",
+    "status": "pending",
+    "priority": "high",
+    "assigned_to": "dev-001",
+    "created_at": "2024-03-10",
+    "tags": ["auth", "bug", "backend"]
+  },
+  {
+    "id": "task-002",
+    "ticket_id": "ticket-003",
+    "title": "Увеличить лимиты rate limiting для enterprise",
+    "description": "Пользователь enterprise плана получает 429. Нужно проверить настройки лимитов.",
+    "status": "in_progress",
+    "priority": "urgent",
+    "assigned_to": "dev-002",
+    "created_at": "2024-03-09",
+    "updated_at": "2024-03-10",
+    "tags": ["api", "performance", "enterprise"]
+  },
+  {
+    "id": "task-003",
+    "ticket_id": "ticket-002",
+    "title": "Подготовить инструкцию по апгрейду плана",
+    "description": "Написать пошаговую инструкцию для пользователя о переходе на Premium.",
+    "status": "pending",
+    "priority": "low",
+    "created_at": "2024-03-11",
+    "tags": ["docs", "support"]
+  },
+  {
+    "id": "task-004",
+    "title": "Добавить мониторинг ошибок авторизации",
+    "description": "Настроить алерты в Sentry для 401/403 ошибок с группировкой по пользователям.",
+    "status": "pending",
+    "priority": "medium",
+    "created_at": "2024-03-10",
+    "tags": ["monitoring", "devops"]
+  },
+  {
+    "id": "task-005",
+    "title": "Провести код-ревью PR #142",
+    "description": "Ревью изменений в модуле аутентификации от команды backend.",
+    "status": "pending",
+    "priority": "high",
+    "assigned_to": "dev-001",
+    "due_date": "2024-03-12",
+    "created_at": "2024-03-10",
+    "tags": ["review", "auth"]
+  },
+  {
+    "id": "task-006",
+    "title": "Обновить документацию API",
+    "description": "Добавить описание новых эндпоинтов v2 API в документацию.",
+    "status": "blocked",
+    "priority": "medium",
+    "created_at": "2024-03-08",
+    "tags": ["docs", "api"]
+  }
+]
